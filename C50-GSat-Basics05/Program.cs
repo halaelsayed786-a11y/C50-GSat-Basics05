@@ -70,12 +70,29 @@ namespace BookAssignment
             //Console.WriteLine("To string: " + genreString);             // Fiction
             //#endregion
 
-            #region 8
-            //Given string genreText = "Science";, convert it into a Genre value usingEnum.Parse() andprint the result.
+            //#region 8
+            ////Given string genreText = "Science";, convert it into a Genre value usingEnum.Parse() andprint the result.
 
-            string genreText = "Science";
-            Genre parsed = (Genre)Enum.Parse(typeof(Genre), genreText);
-            Console.WriteLine("Parsed: " + parsed);                     // Science
+            //string genreText = "Science";
+            //Genre parsed = (Genre)Enum.Parse(typeof(Genre), genreText);
+            //Console.WriteLine("Parsed: " + parsed);                     // Science
+
+            //#endregion
+
+            #region 9
+            //Given string genreText = "Mystery"; (not a valid Genre value), useEnum.TryParse() toattempt the conversion. Print "Unknown genre" if it fails.
+
+            string invalidText = "Mystery";
+            if (Enum.TryParse(invalidText, out Genre result))
+            {
+                Console.WriteLine("Parsed: " + result);
+            }
+            else
+            {
+                Console.WriteLine("Unknown genre");
+            }
+
+            Console.ReadLine();
 
             #endregion
 
