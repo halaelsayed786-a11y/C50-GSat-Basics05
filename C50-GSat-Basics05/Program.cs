@@ -8,6 +8,7 @@ namespace BookAssignment
         // Q1: private -> accessible ONLY inside the Book class
         private string password = "secret";
         internal int copiesInStock = 5;
+        public string Title;
     }
 
     class Program
@@ -26,12 +27,19 @@ namespace BookAssignment
 
               #endregion*/
 
-            #region 2
+            /*#region 2
             //Add an internal int copiesInStock = 5; field to Book. Print it from Main.Does it compile?Why?
             Console.WriteLine("copiesInStock: " + book.copiesInStock);
             // Compiles and prints 5.
             // Why? 'internal' means accessible from any code in the same project, Program and Book are in the same project, so it works.
+            #endregion*/
+
+            #region 3
+            //Add a public string Title; field to Book. Set it and print it from Main.
+            book.Title = "Clean Code";
+            Console.WriteLine("Title: " + book.Title);
             #endregion
+
         }
     }
 }
