@@ -56,12 +56,20 @@ namespace BookAssignment
             //Console.WriteLine("Science = " + (int)Genre.Science);       // 2
             //#endregion
 
-            #region 6
-            //Given int genreNumber = 1;, cast it into a Genre value and print the result.
-            int genreNumber = 1;
-            Genre fromNumber = (Genre)genreNumber;
-            Console.WriteLine("From int: " + fromNumber);               // NonFiction
+            //#region 6
+            ////Given int genreNumber = 1;, cast it into a Genre value and print the result.
+            //int genreNumber = 1;
+            //Genre fromNumber = (Genre)genreNumber;
+            //Console.WriteLine("From int: " + fromNumber);               // NonFiction
+            //#endregion
+
+            #region 7
+            //Given Genre genre = Genre.Fiction;, convert it into a string using ToString()and print it.
+            Genre genre = Genre.Fiction;
+            string genreString = genre.ToString();
+            Console.WriteLine("To string: " + genreString);             // Fiction
             #endregion
+
         }
     }
 }
