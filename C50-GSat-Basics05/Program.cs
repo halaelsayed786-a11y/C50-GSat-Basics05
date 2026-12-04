@@ -63,11 +63,20 @@ namespace BookAssignment
             //Console.WriteLine("From int: " + fromNumber);               // NonFiction
             //#endregion
 
-            #region 7
-            //Given Genre genre = Genre.Fiction;, convert it into a string using ToString()and print it.
-            Genre genre = Genre.Fiction;
-            string genreString = genre.ToString();
-            Console.WriteLine("To string: " + genreString);             // Fiction
+            //#region 7
+            ////Given Genre genre = Genre.Fiction;, convert it into a string using ToString()and print it.
+            //Genre genre = Genre.Fiction;
+            //string genreString = genre.ToString();
+            //Console.WriteLine("To string: " + genreString);             // Fiction
+            //#endregion
+
+            #region 8
+            //Given string genreText = "Science";, convert it into a Genre value usingEnum.Parse() andprint the result.
+
+            string genreText = "Science";
+            Genre parsed = (Genre)Enum.Parse(typeof(Genre), genreText);
+            Console.WriteLine("Parsed: " + parsed);                     // Science
+
             #endregion
 
         }
