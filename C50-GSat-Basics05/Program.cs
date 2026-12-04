@@ -2,6 +2,7 @@
 
 namespace BookAssignment
 {
+    enum Genre { Fiction, NonFiction, Science }
 
     class Book
     {
@@ -9,6 +10,7 @@ namespace BookAssignment
         private string password = "secret";
         internal int copiesInStock = 5;
         public string Title;
+        public Genre Genre { get; set; }
     }
 
     class Program
@@ -34,12 +36,17 @@ namespace BookAssignment
             // Why? 'internal' means accessible from any code in the same project, Program and Book are in the same project, so it works.
             #endregion*/
 
-            #region 3
-            //Add a public string Title; field to Book. Set it and print it from Main.
-            book.Title = "Clean Code";
-            Console.WriteLine("Title: " + book.Title);
-            #endregion
+            //#region 3
+            ////Add a public string Title; field to Book. Set it and print it from Main.
+            //book.Title = "Clean Code";
+            //Console.WriteLine("Title: " + book.Title);
+            //#endregion
 
+            #region 4
+            //Declare an enum Genre { Fiction, NonFiction, Science }. Add a Genre property toBook,assign it Genre.Science, and print it.
+            book.Genre = Genre.Science;
+            Console.WriteLine("Genre: " + book.Genre);
+            #endregion
         }
     }
 }
