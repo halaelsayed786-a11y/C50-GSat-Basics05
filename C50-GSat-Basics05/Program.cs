@@ -48,12 +48,19 @@ namespace BookAssignment
             Console.WriteLine("Genre: " + book.Genre);
             #endregion*/
 
-            #region 5
-            //Using the Genre enum above, print the underlying int value ofGenre.Fiction,Genre.NonFiction, and Genre.Science by casting each to int.
+            //#region 5
+            ////Using the Genre enum above, print the underlying int value ofGenre.Fiction,Genre.NonFiction, and Genre.Science by casting each to int.
 
-            Console.WriteLine("Fiction = " + (int)Genre.Fiction);       // 0
-            Console.WriteLine("NonFiction = " + (int)Genre.NonFiction); // 1
-            Console.WriteLine("Science = " + (int)Genre.Science);       // 2
+            //Console.WriteLine("Fiction = " + (int)Genre.Fiction);       // 0
+            //Console.WriteLine("NonFiction = " + (int)Genre.NonFiction); // 1
+            //Console.WriteLine("Science = " + (int)Genre.Science);       // 2
+            //#endregion
+
+            #region 6
+            //Given int genreNumber = 1;, cast it into a Genre value and print the result.
+            int genreNumber = 1;
+            Genre fromNumber = (Genre)genreNumber;
+            Console.WriteLine("From int: " + fromNumber);               // NonFiction
             #endregion
         }
     }
